@@ -6,7 +6,7 @@
 # version and the checksum for a release.
 
 pkgname=lore-tui
-pkgver=0.4.4
+pkgver=0.4.9
 pkgrel=1
 pkgdesc='Every command you can type, A to Z, with an offline page for each'
 arch=('x86_64' 'aarch64')
@@ -18,7 +18,7 @@ optdepends=('man-db: the MANUAL section, and flags for lore explain')
 provides=('lore')
 conflicts=('lore' 'lore-bin')
 source=("$pkgname-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz")
-sha256sums=('cdfbfef2435c83c69ef01afcd2960e3f480a0d7e8ff204da420309f11d439006')
+sha256sums=('9a10cf671b6986a6d0479fbf3ec253024d05c4d06b67e7b7e2b547e7f29cac02')
 
 prepare() {
   cd "lore-$pkgver"

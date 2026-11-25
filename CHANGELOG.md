@@ -13,6 +13,11 @@ the version in `Cargo.toml`, and its subject starts with that version
 
 ## [Unreleased]
 
+### Changed
+
+- **The AUR and Homebrew files point at the v0.4.9 release**
+  (`packaging/update.sh 0.4.9`): its version and checksums.
+
 ## [0.4.9] - 2026-11-25
 
 lore's own licence in place of MIT, three fixes found in a use test, and
