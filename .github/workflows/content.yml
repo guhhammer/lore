@@ -28,7 +28,7 @@ jobs:
   publish:
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
       - name: tldr-pages, newest
         run: git clone --depth 1 https://github.com/tldr-pages/tldr.git .content-draft/tldr-src
       - name: The pages

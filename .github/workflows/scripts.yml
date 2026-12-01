@@ -36,13 +36,13 @@ jobs:
   shell:
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
       - run: shellcheck cli/make cli/clean scripts/release/*.sh completions/lore.bash packaging/update.sh claude-plugin/scripts/setup.sh
 
   python:
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
       - name: The content scripts parse
         run: |
           python3 -c 'import ast, sys
