@@ -24,7 +24,7 @@ path = "src/main.rs"
 # `lore --update-pages`: unpacks tldr-pages' zip files (deflate), in pure Rust.
 miniz_oxide = { version = "0.8", default-features = false, features = ["with-alloc"] }
 ratatui = "0.30.2"
-ruzstd = "0.8.2"
+ruzstd = "0.9.1"
 # The docs topic: DevDocs' index.json and db.json, read when a set is downloaded.
 serde_json = "1"
 # How many columns a character takes (2 for Chinese, Japanese, Korean). Already
