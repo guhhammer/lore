@@ -22,7 +22,7 @@ path = "src/main.rs"
 
 [dependencies]
 # `lore --update-pages`: unpacks tldr-pages' zip files (deflate), in pure Rust.
-miniz_oxide = { version = "0.8", default-features = false, features = ["with-alloc"] }
+miniz_oxide = { version = "0.9", default-features = false, features = ["with-alloc"] }
 ratatui = "0.30.2"
 ruzstd = "0.8.2"
 # The docs topic: DevDocs' index.json and db.json, read when a set is downloaded.
